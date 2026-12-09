@@ -7,7 +7,8 @@
 # WASD moves and aims. Space fires. Try Space at spawn to hit the red target.
 # Reach the green lift. R restarts/redraws the level. Q quits.
 
-
+# Changelog:
+# Implemented firing mechanic
 
 .data 0x10010000
 # 64 x 64 display units, one RGB word per unit. Keep this first.
