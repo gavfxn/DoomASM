@@ -9,6 +9,7 @@
 
 # Changelog:
 # Implemented firing mechanic
+# To implement the main menu mecanic
 
 .data 0x10010000
 # 64 x 64 display units, one RGB word per unit. Keep this first.
@@ -39,7 +40,7 @@ practiceTarget: .ascii "T"    # Column 4 of row 1. Restart restores this byte.
     .ascii "#.####.#.###.#.#"
     .ascii "#.#....#.....#.#"
     .ascii "#......#......E#"
-    .ascii "################"
+    .asciiz "################"
 
 .align 2
 palette:
